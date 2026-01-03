@@ -1,0 +1,2 @@
+# Phase 1 Todo App - No external dependencies required
+# All functionality uses Python standard library only
